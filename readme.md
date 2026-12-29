@@ -182,6 +182,7 @@ This is a list of some of my favorite websites I have found on the internet. Fee
 ### AI
 - [Stable Diffusion - AI Text to Image](https://huggingface.co/spaces/stabilityai/stable-diffusion)
 - [AI Text to Speech](https://fakeyou.com/tts)
+- [LobbyClip - Two-Photo Hotel-Lobby Videos](https://www.lobbyclip.com/) - Free photo-layout previews; paid AI MP4 generation.
 ### File Sharing
 - [File Sharing](https://www.file.io/)
 - [File Sharing (AirDrop Style)](https://filedrop.io/)
