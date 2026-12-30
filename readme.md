@@ -163,6 +163,7 @@ This is a list of some of my favorite websites I have found on the internet. Fee
 - [Seatguru - Find the Best Flights & Seat Maps](https://www.seatguru.com/)
 
 ## Tools
+- [Eat the Earth Guide - Utensil Calculator](https://www.eattheearthguide.fyi/upgrades) - Free English/Chinese browser calculator for calorie gaps across all 15 Eat the Earth utensils.
 - [Link Unshortener](https://unshorten.me/)
 - [What is My IP](https://www.whatsmyip.org/)
 - [What is My IP](https://whatismyipaddress.com/)
